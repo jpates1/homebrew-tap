@@ -1,9 +1,9 @@
 class CoOrigin < Formula
   desc "Screenshot memory CLI — scan, summarize, and organize your screenshots"
   homepage "https://co-origin.com"
-  url "https://github.com/jpates1/co-origin/releases/download/v0.1.0/co-origin-v0.1.0-macos.tar.gz"
-  sha256 "3b368c049c819194b79ac6872431ddcb60404575926282d3fd02c673bd66710d"
-  version "0.1.0"
+  url "https://github.com/jpates1/co-origin/releases/download/v0.1.1/co-origin-v0.1.1-macos.tar.gz"
+  sha256 "d8095feead46ee8515c6f3c2155d89e9b9c3224cacb870e2d6debc954bc097fc"
+  version "0.1.1"
   license "MIT"
 
   depends_on :macos
